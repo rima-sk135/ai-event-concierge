@@ -1,0 +1,6 @@
+{
+  "name": "FinStack India — AI Event Concierge",
+  "description": "AI Event Concierge and conflict-free conference scheduler with in-memory Gemini RAG for Indian fintech and digital public infrastructure summits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
